@@ -1,0 +1,22 @@
+PODS:
+  - AppsFlyerFramework (6.18.0):
+    - AppsFlyerFramework/Main (= 6.18.0)
+  - AppsFlyerFramework/Main (6.18.0)
+  - ReachabilitySwift (5.2.4)
+
+DEPENDENCIES:
+  - AppsFlyerFramework
+  - ReachabilitySwift
+
+SPEC REPOS:
+  trunk:
+    - AppsFlyerFramework
+    - ReachabilitySwift
+
+SPEC CHECKSUMS:
+  AppsFlyerFramework: c1e1e4cd3b98ffdca2fe32b17ae93909e409b6ab
+  ReachabilitySwift: 32793e867593cfc1177f5d16491e3a197d2fccda
+
+PODFILE CHECKSUM: 69945575bc0dc356fa07a94fc87aa20d9f7cda70
+
+COCOAPODS: 1.16.2
